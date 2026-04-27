@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif; /* Police type journal */
+    background-color: #fdfaf6; /* Beige très clair */
+    color: #4a4a4a;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #2d5a27; /* Vert forêt */
+    margin: 0;
+}
+
+.gallery {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    border-left: 5px solid #2d5a27;
+}
+
+h2 {
+    margin-top: 0;
+    color: #333;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #999;
+    padding: 40px 0;
+}
